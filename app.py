@@ -18,7 +18,7 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, Tabl
 # ==========================================
 SETOR = "Coordenação do Curso Técnico em Mecatrônica"
 CIDADE = "Caruaru - PE"
-EMAIL_COORDENADOR = "coordenacao.mecatronica@caruaru.ifpe.edu.br"
+EMAIL_COORDENADOR = "mecatronica@caruaru.ifpe.edu.br"
 
 PROFESSORES = {
     "Emerson Sarmanho Siqueira": "2976421",
