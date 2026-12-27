@@ -22,7 +22,7 @@ EMAIL_COORDENADOR = "coordenacao.mecatronica@caruaru.ifpe.edu.br"
 
 PROFESSORES = {
     "Emerson Sarmanho Siqueira": "2976421",
-    "Professor(a) 2": "0000002",
+    "Marcus Vinicius Duarte dos Santos": "1199642",
     "Professor(a) 3": "0000003",
     "Professor(a) 4": "0000004",
     "Professor(a) 5": "0000005",
