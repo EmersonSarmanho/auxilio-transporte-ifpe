@@ -24,7 +24,7 @@ PROFESSORES = {
     "Emerson Sarmanho Siqueira": "2976421",
     "Marcus Vinicius Duarte dos Santos": "1199642",
     "Josley Maycon de Sousa Nóbrega": "1072443",
-    "Professor(a) 4": "0000004",
+    "Renato Luiz da Silva": "2999978",
     "Professor(a) 5": "0000005",
     "Professor(a) 6": "0000006",
     "Professor(a) 7": "0000007",
