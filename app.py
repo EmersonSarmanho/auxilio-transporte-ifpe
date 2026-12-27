@@ -1,6 +1,7 @@
 import calendar
 import io
 from datetime import date, timedelta
+from pathlib import Path
 from urllib.parse import quote
 
 import streamlit as st
@@ -17,7 +18,7 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, Tabl
 # ==========================================
 SETOR = "Coordenação do Curso Técnico em Mecatrônica"
 CIDADE = "Caruaru - PE"
-EMAIL_COORDENADOR = "mecatronica@caruaru.ifpe.edu.br"
+EMAIL_COORDENADOR = "coordenacao.mecatronica@caruaru.ifpe.edu.br"
 
 PROFESSORES = {
     "Emerson Sarmanho Siqueira": "2976421",
@@ -220,8 +221,14 @@ def gerar_pdf_declaracao(nome: str, siape: str, mes: int, ano: int, dias_marcado
 # ==========================================
 st.set_page_config(page_title="Auxílio-Transporte - IFPE", page_icon="🚌", layout="centered")
 
-st.title("🚌 Declaração de Deslocamentos Mensais")
-st.caption(f"{SETOR} — IFPE Campus Caruaru")
+# Cabeçalho com logo do IFPE
+col_logo, col_titulo = st.columns([1, 4], vertical_alignment="center")
+with col_logo:
+    if Path("logo_ifpe.png").exists():
+        st.image("logo_ifpe.png", width=120)
+with col_titulo:
+    st.title("Declaração de Deslocamentos Mensais")
+    st.caption(f"{SETOR} — IFPE Campus Caruaru")
 
 # Passo 1: Identificação e Período
 col1, col2, col3 = st.columns([2, 1, 1])
